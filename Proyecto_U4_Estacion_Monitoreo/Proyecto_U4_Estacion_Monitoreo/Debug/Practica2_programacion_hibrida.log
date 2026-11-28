@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (Practica2_programacion_hibrida.vcxproj, Proyecto-U4.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Assembling estacion.asm...
+estacion.asm(271): warning A6001: no return from procedure
+  main.c
+  Practica2_programacion_hibrida.vcxproj -> C:\Users\ulise\OneDrive\Documents\github\U4-Proyecto-Estacion-Monitoreo-USB\Proyecto_U4_Estacion_Monitoreo\Debug\Proyecto_U4_Estacion_Monitoreo.exe
