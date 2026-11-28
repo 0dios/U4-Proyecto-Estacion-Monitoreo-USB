@@ -28,13 +28,13 @@ Programa híbrido en C y MASM que detecta una memoria USB, lee sus temperaturas 
 
 | Archivo |
 |---|
-| [main.c](Proyecto_U4_Estacion_Monitoreo/main.c) |
-| [estacion.asm](Proyecto_U4_Estacion_Monitoreo/estacion.asm) |
+| [main.c](Proyecto_U4_Estacion_Monitoreo/Proyecto_U4_Estacion_Monitoreo/main.c) |
+| [estacion.asm](Proyecto_U4_Estacion_Monitoreo/Proyecto_U4_Estacion_Monitoreo/estacion.asm) |
 
 ## Archivos de la USB
 
 | Archivo |
 |---|
-| `sensor.ini` |
-| `lecturas.csv` |
-| `resultados.csv` |
+| [sensor.ini](sensor.ini) |
+| [lecturas.csv](lecturas.csv) |
+| [resultados.csv](resultados.csv) |
